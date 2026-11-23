@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-11-16",
-  "nextRefresh": "2026-11-23",
-  "headline": "Thanksgiving week is a cozy-content week: soft-launch the holiday menu with the \"My Moon My Man\" sound (still climbing fast), film a turkey-shaped pastry board before Thursday, and use Mariah's \"It's time\" to flip the shop into holiday mode.",
+  "lastUpdated": "2026-11-23",
+  "nextRefresh": "2026-11-30",
+  "headline": "Thanksgiving week: soft-launch Small Business Saturday with \"My Moon My Man\" (now #1 worldwide on Tokchart), flip the shop into holiday mode with Mariah's \"It's time,\" and start a month-by-month \"A random day in...\" year recap that can run all December.",
   "upcoming": [
     {
       "name": "\"My Moon My Man\" soft launch",
       "platforms": ["TikTok", "Instagram Reels"],
       "stage": "rising",
       "firstSeen": "2026-10-27",
-      "signal": "Tokchart (Nov 16, 2026): first used Oct 27, about 375K videos, +100,400 new videos in a day (+12% on the day before), #4 on the worldwide sound chart. About 32% of its videos are from the US. It is also #1 on New Engen's TikTok trends list (updated Nov 13, 2026).",
+      "signal": "Tokchart (Nov 23, 2026): first used Oct 27, about 970K videos, +65,338 new videos in a day (+7.3% on the day before), #1 on the worldwide sound chart for 7 days. About 19% of its videos are from the US. #3 on New Engen's TikTok trends list (updated Nov 20, 2026). Growth is slowing from last week's pace, so post this week.",
       "whatItIs": "A dreamy, romantic cover used for \"soft launches\": subtle teasers that show a corner of something special without the full reveal, like intertwined hands or two coffee orders on a counter.",
-      "coffeeShopIdea": "Soft-launch the holiday menu: a sleeve of a new cup, a close-up of a house-made syrup bottle, or two drinks side by side on the counter, then reveal the full menu on the next post. Also works as a \"perfect pairing\" clip of a latte and a pastry from our local baker.",
-      "postBy": "2026-11-23",
+      "coffeeShopIdea": "Soft-launch Small Business Saturday: a sleeve of a new holiday cup, a close-up of a house-made syrup bottle, or two drinks side by side on the counter, then reveal the full special on the next post. Also works as a \"perfect pairing\" clip of a latte and a pastry from our local baker.",
+      "postBy": "2026-11-27",
       "links": [
         { "label": "Sound on TikTok", "url": "https://www.tiktok.com/music/my-moon-my-man-finneas-cover-7701470458784320288" },
         { "label": "Chart stats on Tokchart", "url": "https://tokchart.com/sounds/niki-my-moon-my-man-finneas-cover_7701470458784320288" },
@@ -23,23 +23,52 @@
       "platforms": ["TikTok", "Instagram Reels"],
       "stage": "rising",
       "firstSeen": "2026-11-01",
-      "signal": "#3 on New Engen's TikTok trends list (updated Nov 13, 2026), which notes coffee shops bringing holiday drinks back to the menu as a core use of the sound.",
+      "signal": "#5 on New Engen's TikTok trends list (updated Nov 20, 2026), which names holiday drinks returning to coffee shop menus as a core use of the sound. It holds through the first week of December and then fades.",
       "whatItIs": "A quick before-and-after: something still plain or autumn-y, then a cut on \"It's time\" to the festive version.",
       "coffeeShopIdea": "The shop flips to holiday mode: bare counter, then lights, garland, and the holiday syrups lined up. Or the first holiday drink ordered of the season. Add text like \"It's November... you know what that means.\" The audio is Mariah's voice, so check it's available to business accounts or use an approved holiday track.",
-      "postBy": "2026-11-22",
+      "postBy": "2026-12-04",
       "links": [
         { "label": "How the trend works (New Engen)", "url": "https://newengen.com/insights/tiktok-trends/" }
       ]
     },
     {
-      "name": "Turkey charcuterie boards (pastry version)",
+      "name": "\"A random day in...\" year recap",
       "platforms": ["TikTok", "Instagram Reels"],
+      "stage": "early",
+      "firstSeen": "2026-11-20",
+      "signal": "New on Later's Instagram Reels list as \"I feel like I haven't done much this year\" (Nov 20, 2026) and #2 on New Engen's TikTok trends list (updated Nov 20, 2026). It will keep growing through December as people look back on the year.",
+      "whatItIs": "One everyday clip from each month, labeled \"a random day in January,\" \"February,\" and so on, opening with \"I feel like I haven't done much this year...\" and then proving otherwise.",
+      "coffeeShopIdea": "Bucket & the Bean's year in 12 clips: a latte pour, a new syrup, a featured artist's opening, a weekly community event, a local partner visit, the baker dropping off pastries. Close on a thank-you to our regulars. Great for the owner and staff to appear on camera.",
+      "postBy": "2026-12-20",
+      "links": [
+        { "label": "Trend sound on Instagram (listen before using)", "url": "https://www.instagram.com/reels/audio/1969670177763370/" },
+        { "label": "Later's Reels trend list", "url": "https://later.com/blog/instagram-reels-trends/" },
+        { "label": "How the trend works (New Engen)", "url": "https://newengen.com/insights/tiktok-trends/" }
+      ]
+    },
+    {
+      "name": "\"Dear Santa\" wish list",
+      "platforms": ["Instagram Reels"],
+      "stage": "early",
+      "firstSeen": "2026-11-20",
+      "signal": "New on Later's Instagram Reels list (Nov 20, 2026). Later calls out brands, saying it works as a free gift guide. The audio is an instrumental of Last Christmas, so there are no lyrics to worry about.",
+      "whatItIs": "A holiday wish list made personal: start with \"Dear Santa...\" and finish it with what you want under the tree, shown in quick clips.",
+      "coffeeShopIdea": "\"Dear Santa, I'd like a cozy morning, a maple latte, and a pastry from our local baker.\" Turn it into a gift guide: locally roasted beans, loose-leaf teas, a bottle of house-made syrup, and a gift from a local artist.",
+      "postBy": "2026-12-06",
+      "links": [
+        { "label": "Trend sound on Instagram (listen before using)", "url": "https://www.instagram.com/reels/audio/798069364260186/" },
+        { "label": "Later's Reels trend list", "url": "https://later.com/blog/instagram-reels-trends/" }
+      ]
+    },
+    {
+      "name": "Gossip Girl Thanksgiving (format only)",
+      "platforms": ["TikTok"],
       "stage": "rising",
-      "firstSeen": "2026-11-10",
-      "signal": "#2 on New Engen's TikTok trends list (updated Nov 13, 2026). Seasonal, so it peaks right up to Thanksgiving on Nov 26 and then drops fast.",
-      "whatItIs": "A satisfying overhead build of a board fanned into turkey tail feathers, with the finished turkey saved for the last seconds. Viewers save these as plans for their own table.",
-      "coffeeShopIdea": "Build a turkey out of mini pastries, cookies, and fruit from our local baker, with a coffee-milk or latte beside it. Film overhead, sped up. Offer it as a pre-order or a Friendsgiving treat tray.",
-      "postBy": "2026-11-24",
+      "firstSeen": "2026-11-13",
+      "signal": "#1 on New Engen's TikTok trends list (updated Nov 20, 2026). It is seasonal and will drop right after Thanksgiving, so post before Thursday.",
+      "whatItIs": "A mock-dramatic dinner table: pointed glances, slow sips, and loaded silences, with on-screen text naming a harmless awkward topic.",
+      "coffeeShopIdea": "Staff sit around a table of pastries and mugs, trading dramatic side-eyes over who gets the last slice of pie or the last pumpkin-spice syrup pump. Keep it silly and warm. Use a clean sound from TikTok's Commercial Music Library or confirm the original audio is available to business accounts.",
+      "postBy": "2026-11-25",
       "links": [
         { "label": "How the trend works (New Engen)", "url": "https://newengen.com/insights/tiktok-trends/" }
       ]
@@ -47,28 +76,27 @@
     {
       "name": "Chipmunks dance (staff group of three)",
       "platforms": ["TikTok"],
-      "stage": "early",
+      "stage": "rising",
       "firstSeen": "2026-11-13",
-      "signal": "#4 on New Engen's TikTok trends list (updated Nov 13, 2026) and described as spreading fast. The routine is short enough to learn in an afternoon. Video counts weren't published, so check the sound in the app.",
+      "signal": "#6 on New Engen's TikTok trends list (updated Nov 20, 2026), described as spreading quickly. The routine is short enough to learn in an afternoon. Video counts weren't published, so check the sound in the app.",
       "whatItIs": "Groups of three hit a goofy routine of jumps, kicks, and spins to a sped-up, chipmunk-voiced remix. The more everyone commits, the better it lands.",
       "coffeeShopIdea": "Three baristas in aprons do the routine in front of the espresso bar before opening. Quick, funny, and shows off the team. Listen to the full sound and confirm it's business-safe before posting.",
-      "postBy": "2026-11-27",
+      "postBy": "2026-11-30",
       "links": [
         { "label": "How the trend works (New Engen)", "url": "https://newengen.com/insights/tiktok-trends/" }
       ]
     },
     {
-      "name": "\"5 stages of being...\"",
-      "platforms": ["Instagram Reels"],
-      "stage": "early",
+      "name": "\"Go, Go, Go\" (format only)",
+      "platforms": ["TikTok"],
+      "stage": "rising",
       "firstSeen": "2026-11-13",
-      "signal": "Newest entry (Nov 13, 2026) on Later's weekly Instagram Reels trend list.",
-      "whatItIs": "Five clips and five moods, from confident and hyped to fully overwhelmed, titled \"5 stages of being...\" with whatever fits your world.",
-      "coffeeShopIdea": "\"5 stages of being a barista on Wednesday before Thanksgiving\": calm, first rush, pie-order panic, oat milk running low, then the final cup and a happy sigh. Keep it warm and funny.",
-      "postBy": "2026-11-25",
+      "signal": "#9 on New Engen's TikTok trends list (updated Nov 20, 2026), with \"knowing your coffee order is about to be called\" named as an example situation.",
+      "whatItIs": "Lip-sync a frantic \"go, go, go\" clip over on-screen text describing a moment that calls for instant action.",
+      "coffeeShopIdea": "Text like \"when they call your name and it's the new holiday latte\" or \"POV: the pastry case just got refilled.\" Use a clean sound from TikTok's Commercial Music Library or Meta's sound collection rather than the original clip.",
+      "postBy": "2026-11-30",
       "links": [
-        { "label": "Trend sound on Instagram (listen before using)", "url": "https://www.instagram.com/reels/audio/28492404660419811/" },
-        { "label": "Later's Reels trend list", "url": "https://later.com/blog/instagram-reels-trends/" }
+        { "label": "How the trend works (New Engen)", "url": "https://newengen.com/insights/tiktok-trends/" }
       ]
     },
     {
@@ -76,56 +104,53 @@
       "platforms": ["Instagram Reels"],
       "stage": "early",
       "firstSeen": "2026-11-13",
-      "signal": "Added to Later's weekly Instagram Reels trend list on Nov 13, 2026, as a spin on the day-in-the-life timestamp format.",
+      "signal": "On Later's weekly Instagram Reels trend list since Nov 13, 2026, as a spin on the day-in-the-life timestamp format. Later says it works especially well for service businesses as a behind-the-scenes look.",
       "whatItIs": "Timestamp the journey of a single visit, from walking in to walking out, instead of a whole day.",
       "coffeeShopIdea": "One customer's visit to Bucket & the Bean: 9:02 walks in, 9:04 picks a syrup, 9:06 first sip, 9:20 chats with the featured artist, 9:35 walks out with beans to go. A calm behind-the-scenes look at the space.",
-      "postBy": "2026-11-27",
+      "postBy": "2026-12-01",
       "links": [
         { "label": "Trend sound on Instagram (listen before using)", "url": "https://www.instagram.com/reels/audio/27734209222913191/" },
         { "label": "Later's Reels trend list", "url": "https://later.com/blog/instagram-reels-trends/" }
-      ]
-    },
-    {
-      "name": "\"Go, Go, Go\" (format only)",
-      "platforms": ["TikTok"],
-      "stage": "early",
-      "firstSeen": "2026-11-13",
-      "signal": "#7 on New Engen's TikTok trends list (updated Nov 13, 2026). New Engen specifically cites \"coffee pickup\" as an example situation.",
-      "whatItIs": "Lip-sync a frantic \"go, go, go\" clip over on-screen text describing a moment that calls for instant action.",
-      "coffeeShopIdea": "Text like \"when they call your name and it's the new holiday latte\" or \"POV: the pastry case just got refilled.\" Use a clean sound from TikTok's Commercial Music Library or Meta's sound collection rather than the original clip.",
-      "postBy": "2026-11-25",
-      "links": [
-        { "label": "How the trend works (New Engen)", "url": "https://newengen.com/insights/tiktok-trends/" }
-      ]
-    },
-    {
-      "name": "\"I just wanna...\" lifestyle wish list (format only)",
-      "platforms": ["Instagram Reels", "TikTok"],
-      "stage": "rising",
-      "firstSeen": "2026-10-20",
-      "signal": "On Later's list as \"I just wanna\" (Nov 6, 2026) and #12 on New Engen's TikTok list (Nov 13, 2026), so it is still circulating a few weeks after it started.",
-      "whatItIs": "\"I just wanna...\" over lifestyle B-roll, revealing how the creator would spend a windfall, or the jobs and passions behind their day.",
-      "coffeeShopIdea": "\"I just wanna roast the beans, pour the latte art, and hang a new artist's work\" over clips of exactly that. We aren't confirming the original song's lyrics are family-friendly, so use a clean sound from TikTok's Commercial Music Library or Meta's sound collection.",
-      "postBy": "2026-11-22",
-      "links": [
-        { "label": "Later's Reels trend list", "url": "https://later.com/blog/instagram-reels-trends/" },
-        { "label": "How the trend works (New Engen)", "url": "https://newengen.com/insights/tiktok-trends/" }
       ]
     }
   ],
   "tailEnd": [
     {
-      "name": "\"Toggle on,\" \"Recharged\" 1% to 100%, and \"Small text zoom\"",
+      "name": "Turkey charcuterie boards (pastry version)",
+      "platforms": ["TikTok", "Instagram Reels"],
+      "whyItsFading": "A pure Thanksgiving moment that ends Thursday, Nov 26. Still worth one last post today or tomorrow (a turkey made of mini pastries from our local baker), then retire it until next November.",
+      "links": [
+        { "label": "How the trend works (New Engen)", "url": "https://newengen.com/insights/tiktok-trends/" }
+      ]
+    },
+    {
+      "name": "\"5 stages of being...\"",
       "platforms": ["Instagram Reels"],
-      "whyItsFading": "All three were added to Later's list on Oct 30 and have since been replaced by Nov 6 and Nov 13 entries. They're evergreen enough to reuse for a menu tease or a morning-coffee glow-up, but they're no longer fresh. (The sound most paired with \"Small text zoom\" comes from a song with explicit lyrics, so skip it.)",
+      "whyItsFading": "On Later's list since Nov 13 and replaced by three newer entries on Nov 20. Still fun for a funny \"5 stages of a Thanksgiving-week barista\" clip, but no longer new.",
       "links": [
         { "label": "Later's Reels trend list", "url": "https://later.com/blog/instagram-reels-trends/" }
       ]
     },
     {
-      "name": "Vlog timestamps and \"My reaction\"",
+      "name": "\"I just wanna...\" lifestyle wish list (format only)",
+      "platforms": ["Instagram Reels", "TikTok"],
+      "whyItsFading": "On Later's list since Nov 6 and now off New Engen's top spots. The original song is by Tate McRae and we haven't confirmed its lyrics are family-friendly, so only reuse the format with a clean business-safe sound.",
+      "links": [
+        { "label": "Later's Reels trend list", "url": "https://later.com/blog/instagram-reels-trends/" }
+      ]
+    },
+    {
+      "name": "\"Toggle on,\" \"Recharged\" 1% to 100%, and \"Small text zoom\"",
       "platforms": ["Instagram Reels"],
-      "whyItsFading": "On Later's list since Oct 23, about three and a half weeks old. The timestamp idea lives on in the newer \"Appointment timestamps\" format.",
+      "whyItsFading": "Added to Later's list on Oct 30, so about three and a half weeks old. They're evergreen enough for a menu tease or a morning-coffee glow-up, but no longer fresh. (The sound most paired with \"Small text zoom\" comes from a song with explicit lyrics, so skip it.)",
+      "links": [
+        { "label": "Later's Reels trend list", "url": "https://later.com/blog/instagram-reels-trends/" }
+      ]
+    },
+    {
+      "name": "Vlog timestamps, \"My reaction,\" and \"Refuse to be limited by a single niche\"",
+      "platforms": ["Instagram Reels"],
+      "whyItsFading": "On Later's list since Oct 23, about a month old. The timestamp idea lives on in the newer \"Appointment timestamps\" format.",
       "links": [
         { "label": "Later's Reels trend list", "url": "https://later.com/blog/instagram-reels-trends/" }
       ]
@@ -133,7 +158,7 @@
     {
       "name": "\"Be OK\" (cheerful dance, relatable confession)",
       "platforms": ["TikTok"],
-      "whyItsFading": "It was a new pick on New Engen's Nov 2 list but didn't make the Nov 13 list, so its moment has passed. The \"relatable cafe mishap\" idea still works with other sounds.",
+      "whyItsFading": "It was a pick on New Engen's Nov 2 list and has been off the list for two updates. The \"relatable cafe mishap\" idea still works with other sounds.",
       "links": [
         { "label": "New Engen TikTok trends", "url": "https://newengen.com/insights/tiktok-trends/" }
       ]
@@ -141,38 +166,16 @@
     {
       "name": "#musteatinmycity (\"Lunch in my city\")",
       "platforms": ["TikTok", "Instagram Reels"],
-      "whyItsFading": "It topped the hashtag chart around Nov 1-2, but it isn't on Tokchart's top 10 now (Nov 16, 2026). The format of a hyper-local \"first sip\" recommendation is evergreen, so keep using it without the hashtag push.",
+      "whyItsFading": "It topped the hashtag chart around Nov 1-2 and is nowhere on Tokchart's top 10 now (Nov 23, 2026). The format of a hyper-local \"first sip\" recommendation is evergreen, so keep using it without the hashtag push.",
       "links": [
         { "label": "#musteatinmycity on TikTok", "url": "https://www.tiktok.com/tag/musteatinmycity" }
       ]
     },
     {
-      "name": "\"Refuse to be limited by a single niche,\" \"Money can't buy happiness, but...,\" and \"Taking one for the team\"",
-      "platforms": ["Instagram Reels"],
-      "whyItsFading": "On Later's list since Oct 16 to Oct 23, so three to four weeks old. Evergreen if you want them: \"...it can buy a maple latte,\" or the barista who taste-tests every holiday syrup \"for the team.\"",
-      "links": [
-        { "label": "Later's Reels trend list", "url": "https://later.com/blog/instagram-reels-trends/" }
-      ]
-    },
-    {
-      "name": "Fan transition, \"Take that chance,\" and outfit formats",
-      "platforms": ["Instagram Reels", "TikTok"],
-      "whyItsFading": "On Later's list since Oct 9, over five weeks old. They're mostly fashion formats and don't translate well to a coffee counter.",
-      "links": []
-    },
-    {
-      "name": "Halloween and October formats (Ramalama, \"Halloween - cute horror song,\" October sounds)",
+      "name": "Halloween and October formats",
       "platforms": ["Instagram Reels", "TikTok"],
       "whyItsFading": "Halloween was Oct 31 and these sounds are gone from the top of the charts. Save the ideas for next October.",
       "links": []
-    },
-    {
-      "name": "Yogurt coffee",
-      "platforms": ["TikTok"],
-      "whyItsFading": "Peaked around March 2026. It still works as a funny taste test, but not as its own trend.",
-      "links": [
-        { "label": "Sprudge on the yogurt coffee trend", "url": "https://sprudge.com/yogurt-coffee-is-the-new-hot-tiktok-coffee-drink-837508.html" }
-      ]
     }
   ],
   "music": [
@@ -181,31 +184,53 @@
       "artist": "Finneas (cover of Feist), posted by niki",
       "platform": "TikTok",
       "trajectory": "rising",
-      "stats": "First used Oct 27, 2026. About 375K videos, +100,400 new videos in the last day (+12%), #4 on Tokchart's worldwide chart (Nov 16, 2026). About 32% of videos are from the US.",
+      "stats": "First used Oct 27, 2026. About 970K videos, +65,338 new videos in the last day (+7.3%), #1 on Tokchart's worldwide chart and #8 on its US chart (Nov 23, 2026). About 19% of videos are from the US.",
       "vibe": "Soft, dreamy, romantic. Gentle enough to make simple footage feel cinematic.",
-      "coffeeShopUse": "Holiday menu soft launch, two drinks side by side, or a latte-and-pastry pairing. Check the lyrics and in-app availability before posting from a business account.",
+      "coffeeShopUse": "Small Business Saturday soft launch, two drinks side by side, or a latte-and-pastry pairing. Check the lyrics and in-app availability before posting from a business account.",
       "businessAccountSafe": "check",
       "link": "https://www.tiktok.com/music/my-moon-my-man-finneas-cover-7701470458784320288"
-    },
-    {
-      "title": "Chopin Nocturne No. 2 Piano Mono",
-      "artist": "moshimo sound design",
-      "platform": "TikTok",
-      "trajectory": "rising",
-      "stats": "About 7.4M videos, with +100,000 new in the last day and #5 on Tokchart's US chart (Nov 16, 2026). First used in 2020, so it's a long-running sound enjoying a new surge. About 16% of videos are from the US.",
-      "vibe": "Calm, elegant solo piano with no lyrics. It fits almost anything.",
-      "coffeeShopUse": "Slow, cozy B-roll: steam off a fresh cup, latte pours, snow or rain outside the window, the art wall in warm light.",
-      "businessAccountSafe": "check",
-      "link": "https://www.tiktok.com/music/chopin-nocturne-no-2-piano-mono-6817665487665629186"
     },
     {
       "title": "It's Time (Mariah's holiday kickoff audio)",
       "artist": "Mariah Carey",
       "platform": "Both",
       "trajectory": "rising",
-      "stats": "#3 on New Engen's TikTok trends list (updated Nov 13, 2026). Video counts weren't published, so check the sound page in the app.",
+      "stats": "#5 on New Engen's TikTok trends list (updated Nov 20, 2026). Video counts weren't published, so check the sound page in the app.",
       "vibe": "Playful, festive reveal.",
       "coffeeShopUse": "Flip the shop to holiday mode, or the first holiday drink of the season. Check availability for business accounts or recreate the moment with an approved holiday track.",
+      "businessAccountSafe": "check",
+      "link": "https://newengen.com/insights/tiktok-trends/"
+    },
+    {
+      "title": "Last Christmas (Instrumental)",
+      "artist": "Wham!",
+      "platform": "Instagram Reels",
+      "trajectory": "rising",
+      "stats": "Audio for the \"Dear Santa\" trend, added to Later's Reels list on Nov 20, 2026.",
+      "vibe": "Instrumental holiday classic with no lyrics. Warm and nostalgic.",
+      "coffeeShopUse": "A \"Dear Santa\" gift guide of beans, teas, and syrups, or cozy holiday B-roll of the shop lit up in the evening.",
+      "businessAccountSafe": "check",
+      "link": "https://www.instagram.com/reels/audio/798069364260186/"
+    },
+    {
+      "title": "Coming Up Roses",
+      "artist": "Harry Styles",
+      "platform": "Instagram Reels",
+      "trajectory": "rising",
+      "stats": "Audio for the \"I feel like I haven't done much this year\" recap trend, added to Later's Reels list on Nov 20, 2026.",
+      "vibe": "Gentle, reflective, and hopeful.",
+      "coffeeShopUse": "The shop's \"year in 12 clips\" recap. Listen to the full song and check business availability first, or use a calm approved track instead.",
+      "businessAccountSafe": "check",
+      "link": "https://www.instagram.com/reels/audio/1969670177763370/"
+    },
+    {
+      "title": "Whatcha Say",
+      "artist": "Jason Derulo",
+      "platform": "TikTok",
+      "trajectory": "rising",
+      "stats": "The sound behind the \"Gossip Girl Thanksgiving\" trend, #1 on New Engen's TikTok trends list (updated Nov 20, 2026). Seasonal, so expect it to drop after Thanksgiving.",
+      "vibe": "Dramatic and tense, played for laughs with side-eyes.",
+      "coffeeShopUse": "Staff trade dramatic glances over the last slice of pie. Review the full lyrics before using, or recreate the format with a clean sound.",
       "businessAccountSafe": "check",
       "link": "https://newengen.com/insights/tiktok-trends/"
     },
@@ -213,12 +238,23 @@
       "title": "The Blue Danube Waltz",
       "artist": "Royal Symphony Orchestra",
       "platform": "Instagram Reels",
-      "trajectory": "rising",
-      "stats": "The sound behind the \"Every girl for absolutely no reason\" format on Later's Reels list (added Nov 6, 2026).",
+      "trajectory": "fading",
+      "stats": "Sound behind the \"Every girl for absolutely no reason\" format, added to Later's Reels list on Nov 6, 2026. It has been replaced by newer entries.",
       "vibe": "Light, classical waltz with no lyrics. Playful and elegant.",
-      "coffeeShopUse": "A fun \"for absolutely no reason\" moment: a barista suddenly in a festive apron, a pastry-case reveal, or a spontaneous latte-art flourish.",
+      "coffeeShopUse": "A fun \"for absolutely no reason\" moment: a barista suddenly in a festive apron or a spontaneous latte-art flourish. Evergreen but aging.",
       "businessAccountSafe": "check",
       "link": "https://www.instagram.com/reels/audio/2488033034771649/"
+    },
+    {
+      "title": "Chopin Nocturne No. 2 Piano Mono",
+      "artist": "moshimo sound design",
+      "platform": "TikTok",
+      "trajectory": "fading",
+      "stats": "About 7.3M videos, first used in 2020, and now #884 on Tokchart's worldwide chart (Nov 23, 2026). It is no longer on the US top 10 after last week's surge.",
+      "vibe": "Calm, elegant solo piano with no lyrics. It fits almost anything.",
+      "coffeeShopUse": "Slow, cozy B-roll: steam off a fresh cup, latte pours, snow or rain outside the window, the art wall in warm light. A safe evergreen pick.",
+      "businessAccountSafe": "check",
+      "link": "https://www.tiktok.com/music/chopin-nocturne-no-2-piano-mono-6817665487665629186"
     },
     {
       "title": "Mix (the \"Toggle on\" sound)",
@@ -230,29 +266,13 @@
       "coffeeShopUse": "Still usable for a holiday menu reveal or announcing this month's featured artist, but it's aging.",
       "businessAccountSafe": "check",
       "link": "https://www.instagram.com/reels/audio/29285135541104810/"
-    },
-    {
-      "title": "Be OK",
-      "artist": "Ingrid Michaelson",
-      "platform": "TikTok",
-      "trajectory": "fading",
-      "stats": "Was #4 on New Engen's Nov 2, 2026 list but isn't on the Nov 13 list.",
-      "vibe": "Cheerful, upbeat acoustic pop.",
-      "coffeeShopUse": "Fine for a barista swaying behind the counter with funny on-screen text, but the trend has moved on.",
-      "businessAccountSafe": "check",
-      "link": "https://newengen.com/insights/tiktok-trends/"
     }
   ],
   "calendar": [
     {
-      "date": "2026-11-23",
-      "name": "National Espresso Day",
-      "idea": "Go behind the bar: show how we dial in the espresso each morning, or use \"Appointment timestamps\" to follow one shot from grind to first sip."
-    },
-    {
       "date": "2026-11-26",
       "name": "Thanksgiving",
-      "idea": "Share what the team is thankful for: our regulars, our baker, our local partners. Post any holiday-hours changes a few days ahead, and film the turkey pastry board before Thursday."
+      "idea": "Share what the team is thankful for: our regulars, our baker, our local partners. Post any holiday-hours changes a few days ahead."
     },
     {
       "date": "2026-11-27",
@@ -275,14 +295,34 @@
       "idea": "A barista taste-tests every cookie from our local baker \"for the team,\" then finishes with a happy face rating."
     },
     {
+      "date": "2026-12-04",
+      "name": "Hanukkah begins (at sundown)",
+      "idea": "A warm, simple greeting to neighbors celebrating, with a cozy shot of the shop. Keep it respectful and low-key."
+    },
+    {
       "date": "2026-12-13",
       "name": "National Hot Cocoa Day",
-      "idea": "A cozy close-up of a house-made syrup cocoa with toppings, set to a calm piano sound like the Chopin Nocturne."
+      "idea": "A cozy close-up of a house-made syrup cocoa with toppings, set to a calm piano sound."
     },
     {
       "date": "2026-12-21",
       "name": "First day of winter",
       "idea": "A cold-morning-to-warm-cup moment: frosty window, steaming mug. A good \"1% to 100%\" energy recharge clip."
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Christmas Eve",
+      "idea": "Last-minute gifts and a warm send-off: beans, teas, and syrup gift sets, plus holiday hours. Film the team wrapping a gift bag."
+    },
+    {
+      "date": "2026-12-31",
+      "name": "New Year's Eve",
+      "idea": "Post the year-in-12-clips recap if you haven't yet, and thank the community for a great year."
+    },
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "idea": "A fresh-start morning: a first coffee of the year, a peek at the new featured artist, and an invitation to this month's community events."
     }
   ],
   "howToSpotEarly": [
@@ -295,11 +335,11 @@
     "Always listen to the full song and look up the lyrics before using a sound. Some trending clips come from songs that aren't family-friendly."
   ],
   "sources": [
-    { "label": "Tokchart: TikTok trending sounds (US)", "url": "https://tokchart.com/tiktok-trending-sounds/united-states", "checked": "2026-11-16" },
-    { "label": "Tokchart: TikTok trending hashtags", "url": "https://tokchart.com/tiktok-trending-hashtags", "checked": "2026-11-16" },
-    { "label": "Later: Instagram Reels trends (updated weekly)", "url": "https://later.com/blog/instagram-reels-trends/", "checked": "2026-11-16" },
-    { "label": "NewEngen: TikTok trends", "url": "https://newengen.com/insights/tiktok-trends/", "checked": "2026-11-16" },
-    { "label": "TikTok Creative Center", "url": "https://ads.tiktok.com/business/creativecenter/", "checked": "2026-11-16" },
-    { "label": "TikTok Commercial Music Library", "url": "https://ads.tiktok.com/business/en/blog/commercial-music-library", "checked": "2026-11-16" }
+    { "label": "Tokchart: TikTok trending sounds (US)", "url": "https://tokchart.com/tiktok-trending-sounds/united-states", "checked": "2026-11-23" },
+    { "label": "Tokchart: TikTok trending hashtags", "url": "https://tokchart.com/tiktok-trending-hashtags", "checked": "2026-11-23" },
+    { "label": "Later: Instagram Reels trends (updated weekly)", "url": "https://later.com/blog/instagram-reels-trends/", "checked": "2026-11-23" },
+    { "label": "NewEngen: TikTok trends", "url": "https://newengen.com/insights/tiktok-trends/", "checked": "2026-11-23" },
+    { "label": "TikTok Creative Center", "url": "https://ads.tiktok.com/business/creativecenter/", "checked": "2026-11-23" },
+    { "label": "TikTok Commercial Music Library", "url": "https://ads.tiktok.com/business/en/blog/commercial-music-library", "checked": "2026-11-23" }
   ]
 }
