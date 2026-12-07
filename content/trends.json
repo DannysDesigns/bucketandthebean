@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-06",
-  "nextRefresh": "2026-12-07",
-  "headline": "Holiday-season week: film a calm \"I'm With You\" slow-motion moment behind the counter (it's #1 on TikTok and perfect for a coffee shop), stir a latte for the \"My coffee sounded weird this morning\" Last Christmas gag, and borrow the \"2026 Wrapped\" carousel to show off Bucket & the Bean's year. My Moon My Man and Mariah's \"It's time\" have peaked, so retire them.",
+  "lastUpdated": "2026-12-07",
+  "nextRefresh": "2026-12-14",
+  "headline": "Mid-December push: the holiday sounds are still climbing on TikTok (Mariah's \"All I Want for Christmas Is You\" tops the worldwide chart), so film the \"I'm With You\" slow-motion moment and the \"My coffee sounded weird this morning\" gag now, post a \"2026 Wrapped\" carousel for Bucket & the Bean's year, and try the Christmas wrapping-paper reveal for a gift-bag announcement. The Chipmunks dance, My Moon My Man, and the \"It's time\" kickoff are past their peak, so retire them.",
   "upcoming": [
     {
       "name": "\"I'm With You\" slow-motion moment",
@@ -50,7 +50,7 @@
     {
       "name": "\"Christmas list\" and \"Dear Santa\" gift guide",
       "platforms": ["Instagram Reels"],
-      "stage": "early",
+      "stage": "rising",
       "firstSeen": "2026-11-20",
       "signal": "\"Christmas list\" is new on Later's Instagram Reels list (Dec 4, 2026) and builds on \"Dear Santa,\" which has been on Later's list since Nov 20 and is still #8 on New Engen's Instagram list. Later notes it doubles as a gift guide for brands. The \"Christmas list\" version uses an original audio, which is usually available to all accounts.",
       "whatItIs": "Open with the text \"idk what to get you for Christmas,\" then drop a series of obvious hints. Or start with \"Dear Santa...\" and finish it with what you want under the tree.",
@@ -106,16 +106,16 @@
       ]
     },
     {
-      "name": "Chipmunks dance (staff group of three)",
-      "platforms": ["TikTok"],
-      "stage": "rising",
-      "firstSeen": "2026-11-13",
-      "signal": "#8 on New Engen's TikTok trends list (updated Dec 4, 2026), described as spreading quickly, with dance studios posting tutorials. It has been on the list for about three weeks, so post soon. Video counts weren't published, so check the sound in the app.",
-      "whatItIs": "Groups of three hit a goofy routine of jumps, kicks, and spins to a sped-up, chipmunk-voiced remix. The more everyone commits, the better it lands.",
-      "coffeeShopIdea": "Three baristas in aprons do the routine in front of the espresso bar before opening. Quick, funny, and shows off the team. Listen to the full sound and confirm it's business-safe before posting, or recreate the routine with a clean approved track.",
-      "postBy": "2026-12-10",
+      "name": "Christmas wrapping paper reveal",
+      "platforms": ["Instagram Reels", "TikTok"],
+      "stage": "early",
+      "firstSeen": "2026-12-04",
+      "signal": "#9 on New Engen's Instagram trends list (updated Dec 4, 2026), described as a ready-made holiday announcement. New Engen says no set sound is required, so any account can use original audio or commercial-library music.",
+      "whatItIs": "Tear through wrapping paper on camera to reveal a product, offer, or event. It's quick, satisfying, and easy to film in one take.",
+      "coffeeShopIdea": "A barista tears off the paper to reveal the holiday gift bundle: locally roasted beans, loose-leaf tea, a bottle of house-made syrup, and Autocrat coffee syrup for the Rhode Islander on your list. Or reveal this month's featured local artist or a holiday community event. Keep it 6 to 10 seconds.",
+      "postBy": "2026-12-18",
       "links": [
-        { "label": "How the trend works (New Engen)", "url": "https://newengen.com/insights/tiktok-trends/" }
+        { "label": "How the trend works (New Engen)", "url": "https://newengen.com/insights/instagram-trends/" }
       ]
     }
   ],
@@ -138,10 +138,12 @@
       ]
     },
     {
-      "name": "Gossip Girl Thanksgiving (format only)",
+      "name": "Chipmunks dance (format only)",
       "platforms": ["TikTok"],
-      "whyItsFading": "A Thanksgiving-only moment that ended Nov 26 and is gone from New Engen's list. Save the dramatic dinner-table side-eye idea for next year.",
-      "links": []
+      "whyItsFading": "On New Engen's TikTok list since Nov 13, so about three and a half weeks old, and it has been overtaken by Christmas formats. A staff group dance is still a fun team clip, but use a clean approved sound and don't expect it to be early.",
+      "links": [
+        { "label": "How the trend works (New Engen)", "url": "https://newengen.com/insights/tiktok-trends/" }
+      ]
     },
     {
       "name": "\"Go, Go, Go\" (format only)",
@@ -180,6 +182,17 @@
   ],
   "music": [
     {
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "platform": "TikTok",
+      "trajectory": "rising",
+      "stats": "#1 on Tokchart's worldwide chart (Dec 7, 2026). About 16M videos and +100,000 new videos in a day. Older than 3 weeks as a trend, but still accelerating with the holidays.",
+      "vibe": "Joyful, upbeat holiday classic that everyone knows.",
+      "coffeeShopUse": "Holiday drink menu reveal, decorating the shop, or the wrapping-paper gift-bag reveal. It's a licensed track, so verify it's available to business accounts in-app.",
+      "businessAccountSafe": "check",
+      "link": "https://tokchart.com/sounds/mariah-carey-all-i-want-for-christmas-is-you_222454852260487168"
+    },
+    {
       "title": "I'm With You",
       "artist": "Avril Lavigne",
       "platform": "Both",
@@ -217,7 +230,7 @@
       "artist": "Axby",
       "platform": "TikTok",
       "trajectory": "rising",
-      "stats": "#1 on Tokchart's worldwide chart (Dec 6, 2026). About 1.6M videos, +75,445 new videos in a day, first used Sep 20, 2025. About 30% of videos are from the US. Tokchart lists it as an instrumental.",
+      "stats": "#2 on Tokchart's worldwide chart and #4 in the US (Dec 7, 2026). About 1.67M videos, +79,597 new videos in a day (+5.5% on the day before), first used Sep 20, 2025. About 30% of videos are from the US. Tokchart lists it as an instrumental.",
       "vibe": "Soft, wistful instrumental. Gentle and cinematic.",
       "coffeeShopUse": "Slow holiday B-roll: steam off a fresh cup, lights in the window, a latte being poured. No lyrics to worry about, but still verify in-app that it's available to business accounts.",
       "businessAccountSafe": "check",
@@ -228,7 +241,7 @@
       "artist": "Brenda Lee",
       "platform": "TikTok",
       "trajectory": "rising",
-      "stats": "#3 worldwide and #2 on Tokchart's US chart (Dec 6, 2026). About 3.97M videos, +32,250 new videos in a day (+43% on the day before), first used Apr 11, 2020. About 30% of videos are from the US.",
+      "stats": "#3 on Tokchart's US chart and #4 worldwide (Dec 7, 2026). About 3M videos and +32,250 new videos in a day. First used Apr 2020.",
       "vibe": "Upbeat, classic holiday party song.",
       "coffeeShopUse": "A \"holiday drink menu\" montage, the team decorating the shop, or the baker's cookies arriving. It's seasonal, so use it before Christmas. Check availability for business accounts.",
       "businessAccountSafe": "check",
@@ -261,7 +274,7 @@
       "artist": "Geek Music",
       "platform": "TikTok",
       "trajectory": "rising",
-      "stats": "#9 on Tokchart's US chart (Dec 6, 2026). About 798K videos and +6,700 new videos in a day.",
+      "stats": "#8 on Tokchart's US chart (Dec 7, 2026). About 803K videos and +5,000 new videos in a day.",
       "vibe": "Orchestral, whimsical holiday theme. Listen before using, as the title suggests an instrumental.",
       "coffeeShopUse": "Playful holiday opening shots: the shop unboxing decorations, or a barista \"elf\" delivering gift bags of beans.",
       "businessAccountSafe": "check",
@@ -296,9 +309,19 @@
       "idea": "A cozy close-up of a house-made syrup cocoa with toppings, set to a calm instrumental."
     },
     {
+      "date": "2026-12-15",
+      "name": "National Cupcake Day",
+      "idea": "A close-up of a frosted treat from our local baker next to a latte, with a staff taste-test and quick reactions."
+    },
+    {
       "date": "2026-12-17",
       "name": "National Maple Syrup Day",
       "idea": "Spotlight the house-made syrups: a maple latte pour and a behind-the-scenes look at how we make a batch."
+    },
+    {
+      "date": "2026-12-18",
+      "name": "National Bake Cookies Day",
+      "idea": "Ask our local baker for a behind-the-scenes cookie tray shot, then pair a cookie with a house-made syrup latte."
     },
     {
       "date": "2026-12-21",
@@ -334,8 +357,13 @@
       "date": "2027-01-11",
       "name": "National Milk Day",
       "idea": "A Rhode Island moment: pour Autocrat coffee syrup into milk to make a classic coffee milk, the state drink. Ask followers to tell us how they make theirs."
-    }
-  ],
+          },
+          {
+            "date": "2027-01-18",
+            "name": "Winnie the Pooh Day",
+            "idea": "A cozy honey-syrup latte moment: a slow pour, a warm mug, and a question for followers about their favorite comfort drink."
+          }
+        ],
   "howToSpotEarly": [
     "A sound that's climbing the chart fast but is still under about 100K videos is early. That's the sweet spot.",
     "Over about 1M videos with slowing daily growth means it's late. Only use it if the idea is great.",
@@ -346,12 +374,12 @@
     "Always listen to the full song and look up the lyrics before using a sound. Some trending clips come from songs that aren't family-friendly."
   ],
   "sources": [
-    { "label": "Tokchart: TikTok trending sounds (US)", "url": "https://tokchart.com/tiktok-trending-sounds/united-states", "checked": "2026-12-06" },
-    { "label": "Tokchart: TikTok trending sounds (worldwide)", "url": "https://tokchart.com/tiktok-trending-sounds", "checked": "2026-12-06" },
-    { "label": "Tokchart: TikTok trending hashtags", "url": "https://tokchart.com/tiktok-trending-hashtags", "checked": "2026-12-06" },
-    { "label": "Later: Instagram Reels trends (updated weekly)", "url": "https://later.com/blog/instagram-reels-trends/", "checked": "2026-12-06" },
-    { "label": "NewEngen: TikTok trends", "url": "https://newengen.com/insights/tiktok-trends/", "checked": "2026-12-06" },
-    { "label": "NewEngen: Instagram trends", "url": "https://newengen.com/insights/instagram-trends/", "checked": "2026-12-06" },
+    { "label": "Tokchart: TikTok trending sounds (US)", "url": "https://tokchart.com/tiktok-trending-sounds/united-states", "checked": "2026-12-07" },
+    { "label": "Tokchart: TikTok trending sounds (worldwide)", "url": "https://tokchart.com/tiktok-trending-sounds", "checked": "2026-12-07" },
+    { "label": "Tokchart: TikTok trending hashtags", "url": "https://tokchart.com/tiktok-trending-hashtags", "checked": "2026-12-07" },
+    { "label": "Later: Instagram Reels trends (updated weekly)", "url": "https://later.com/blog/instagram-reels-trends/", "checked": "2026-12-07" },
+    { "label": "NewEngen: TikTok trends", "url": "https://newengen.com/insights/tiktok-trends/", "checked": "2026-12-07" },
+    { "label": "NewEngen: Instagram trends", "url": "https://newengen.com/insights/instagram-trends/", "checked": "2026-12-07" },
     { "label": "TikTok Creative Center", "url": "https://ads.tiktok.com/business/creativecenter/", "checked": "2026-12-06" },
     { "label": "TikTok Commercial Music Library", "url": "https://ads.tiktok.com/business/en/blog/commercial-music-library", "checked": "2026-12-06" }
   ]
